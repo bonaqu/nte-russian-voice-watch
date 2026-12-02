@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T03:51:23Z",
+  "generated_at": "2026-12-02T04:28:52Z",
   "methodology": "Public status is based only on official sources and store metadata. Community/media sources are watchlist-only: they may surface an unverified signal, but cannot change the main status without official/store confirmation.",
   "results": [
     {
@@ -12,7 +12,7 @@
       "authority": 1,
       "source_type": "official",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "not_listed",
@@ -30,7 +30,7 @@
       "authority": 1,
       "source_type": "official",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
@@ -48,14 +48,14 @@
       "authority": 1,
       "source_type": "official",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "high",
       "quote": "",
       "reason": "no explicit Russian voice-over claim found",
-      "content_hash": "4a43ef699c65e73df2c8ce46f071f932602d2285344c78951b9a9305c58fe249"
+      "content_hash": "9c7d2b3b40bfc274ccef8058a68159f4097f489af35ac6479625c4efbba3e918"
     },
     {
       "id": "nte-official-jp",
@@ -66,14 +66,14 @@
       "authority": 1,
       "source_type": "official",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "high",
       "quote": "",
       "reason": "no explicit Russian voice-over claim found",
-      "content_hash": "aa215bb8f2a95d3eabd272a7f3c299d9d414c41b7fac33bd749cc3ec2d3c514e"
+      "content_hash": "1c7169f01412ee2c86d239dbabf799cc3ae0a4011e282cda0c902494045c1687"
     },
     {
       "id": "nte-official-kr",
@@ -84,14 +84,14 @@
       "authority": 1,
       "source_type": "official",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "high",
       "quote": "",
       "reason": "no explicit Russian voice-over claim found",
-      "content_hash": "fb848c58162370ac92237392d65c4b1a7fca2bf9959aa68a81105ade1026d253"
+      "content_hash": "1cf2ee5008570fe7e4d5d8cc155b750b9dd4417f967bb489eadc5ad2eb5f39ae"
     },
     {
       "id": "nte-official-ru",
@@ -102,14 +102,14 @@
       "authority": 1,
       "source_type": "official",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "high",
       "quote": "",
       "reason": "no explicit Russian voice-over claim found",
-      "content_hash": "ae4503c1ced93be18fcfd48f8db3780c0cdd8b115712aca9f7725e734f71bf2b"
+      "content_hash": "adbe81273ed57f303d879da62c4ae5bec8d9aae0170354d9bc9e2bf5a6ff7801"
     },
     {
       "id": "nte-official-cn",
@@ -120,14 +120,14 @@
       "authority": 1,
       "source_type": "official",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "high",
       "quote": "",
       "reason": "no explicit Russian voice-over claim found",
-      "content_hash": "7be647e1f9572592cafc66e3be1250ca645a61b0cab0c1cc0c2d1f6876bb0c81"
+      "content_hash": "0087188a1aa527e951bac99bde7d4526b8612f103edc4088a6fa949bea31aed7"
     },
     {
       "id": "playstation-us",
@@ -138,14 +138,14 @@
       "authority": 1,
       "source_type": "store",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "medium",
       "quote": "PlayStation Voice: Chinese, English, Japanese, Korean; Screen Languages: unknown",
       "reason": "PlayStation language metadata was incomplete",
-      "content_hash": "d032606316458b61fff8f67bfe66be6ea338e7ff9c556d7da475260e42ec6a62"
+      "content_hash": "bdaed264dba701b264d77a67c6a4f39e4c014281f965001ef65162a88c0c3a50"
     },
     {
       "id": "steam-global-en",
@@ -156,14 +156,14 @@
       "authority": 1,
       "source_type": "store",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "not_listed",
       "confidence": "high",
       "quote": "Steam language row — Russian: interface=True, full_audio=False, subtitles=True",
       "reason": "Steam Russian row does not mark Full Audio",
-      "content_hash": "3887d89c397ad8a3371ef3164c55349e0559bbf689b7f5aaa554c678382f40b3"
+      "content_hash": "8b318f82caa60e742dda3d9347828c1d59435ee96ffbcac53e430bc3a9695a44"
     },
     {
       "id": "steam-global-jp",
@@ -174,14 +174,14 @@
       "authority": 1,
       "source_type": "store",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "low",
       "quote": "Steam localized page is checked through the structured Full Audio column.",
       "reason": "Russian row was not found in Steam table",
-      "content_hash": "1ebe507c05d8e8f4f3cb75437e9e3d46084a28c7e25b9e92aab601d5da9e6d31"
+      "content_hash": "6009cc4a75c9e76692445af752144e6fad1ad9c751a6c2692d7d3e7fec9792ca"
     },
     {
       "id": "steam-global-kr",
@@ -192,14 +192,14 @@
       "authority": 1,
       "source_type": "store",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
       "confidence": "low",
       "quote": "Steam localized page is checked through the structured Full Audio column.",
       "reason": "Russian row was not found in Steam table",
-      "content_hash": "9c3ae7b516a832a1c90fe625892572a410536f37dd9aee83ab4830a512d27ed4"
+      "content_hash": "4de2063ebb12f525fce36e6b5e19998c2b699bc7360cf0a094c2074eef085cdc"
     },
     {
       "id": "steam-global-ru",
@@ -210,14 +210,14 @@
       "authority": 1,
       "source_type": "store",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "not_listed",
       "confidence": "high",
       "quote": "Steam language row — русский: interface=True, full_audio=False, subtitles=True",
       "reason": "Steam Russian row does not mark Full Audio",
-      "content_hash": "62a2720a6df5e3ab7133598546beea35ec50993b4246a893ee89d389a69643ed"
+      "content_hash": "31e91026b30137f9f8e5a94723350defa0894cc3fbb412826184d78ee7f0e6c2"
     },
     {
       "id": "steam-global-cn",
@@ -228,7 +228,7 @@
       "authority": 1,
       "source_type": "store",
       "requires_official_confirmation": false,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "neutral",
@@ -246,14 +246,14 @@
       "authority": 3,
       "source_type": "watchlist",
       "requires_official_confirmation": true,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "possible",
       "confidence": "low",
       "quote": "异环 俄语 配音 - TapTap 下载 App 下载手机 APP 下载 PC 版 首页 排行榜 今日游戏 云游戏 PC 游戏 发布 社区 TapTap 制造 试玩中 聚光灯 GameJam 10.25-12.10 开发者中心 创作者中心 活动中心 反馈 服务 全部 游戏 社区 用户 搜索加载失败 请检查网络连接后重试 重新加载 热搜",
       "reason": "unverified non-official mention; explicit Russian voice pairing found without clear timing",
-      "content_hash": "6866f68d6c9cfabec3629ca19db81d7cbb6c18a93bf9cb07d7a7db37ec7da551"
+      "content_hash": "066ea881aaf210d6bea8fd051bbc1a10f7f473b002529ea1e342ce86f4446d2c"
     },
     {
       "id": "pcgamer-search",
@@ -264,14 +264,14 @@
       "authority": 3,
       "source_type": "watchlist",
       "requires_official_confirmation": true,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "possible",
       "confidence": "low",
       "quote": "Search results for Neverness to Everness Russian voice | Search | PC Gamer Skip to main content Welcome to PC Gamer club ! Hi , Your membership journey starts here. Keep exploring and earning more as a member. MY A",
       "reason": "unverified non-official mention; explicit Russian voice pairing found without clear timing",
-      "content_hash": "e22506557923a5575b194bb0b285a9345a77eb1f66128fb50ced8e34c7ecf213"
+      "content_hash": "3a4667473bf31ac5ab7850cefd74915cd6e4c1b18e27934da66786b4004d0d9b"
     },
     {
       "id": "inven-search-kr",
@@ -282,14 +282,32 @@
       "authority": 3,
       "source_type": "watchlist",
       "requires_official_confirmation": true,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "possible",
       "confidence": "low",
-      "quote": "이환 러시아어 음성 - 인벤 통합검색 인벤 전체 사이트 맵 통합검색 뉴스 게시판 뉴스 (2026-12-01 ~ 2025-12-02) \"이환 러시아어 음성\" 에 대한 검색 결과가 없습니다. - 뉴스 검색은 1년 단위로 지원됩니다. - 아래 \"계속 검색하기\" 를 누르거나 검색 조건을 바꿔주세요. - 단어를",
+      "quote": "이환 러시아어 음성 - 인벤 통합검색 인벤 전체 사이트 맵 통합검색 뉴스 게시판 뉴스 (2026-12-02 ~ 2025-12-03) \"이환 러시아어 음성\" 에 대한 검색 결과가 없습니다. - 뉴스 검색은 1년 단위로 지원됩니다. - 아래 \"계속 검색하기\" 를 누르거나 검색 조건을 바꿔주세요. - 단어를",
       "reason": "unverified non-official mention; explicit Russian voice pairing found without clear timing",
-      "content_hash": "b758e82c66039609fdbb51c60b57172feb3c3b34ec16ca89d5b7684edfd602bc"
+      "content_hash": "cfe387a91dbb6534425c438c28af9e5b944a73bb4f2178d8dc8a0e6034900882"
+    },
+    {
+      "id": "goha-search-ru",
+      "title": "GoHa search — Russian community",
+      "url": "https://www.goha.ru/search?q=Neverness%20to%20Everness%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0",
+      "category": "unofficial_watch_ru",
+      "language": "ru",
+      "authority": 3,
+      "source_type": "watchlist",
+      "requires_official_confirmation": true,
+      "checked_at": "2026-12-02T04:28:52Z",
+      "ok": true,
+      "http_status": 200,
+      "classification": "possible",
+      "confidence": "low",
+      "quote": "Lake-S, которые придут на смену еще не вышедшим чипам Nova Lake. Сегодня в 05:41 49 просмотров question_answer 0 Форум Аниме-тактика «Позывной: Кедр» с полной русской озвучкой выйдет 3 декабря, но теперь в Японии Издательство GENMUGAME и студия SALYUT-8 официально объявили точную дату запуска японского сервера тактической ролевой игр",
+      "reason": "unverified non-official mention; explicit Russian voice pairing found without clear timing",
+      "content_hash": "ef678ef4dbe56f22291fffab8b0150347d7c33f33f8fd54795e2a9646b481ae7"
     },
     {
       "id": "kanobu-search-ru",
@@ -300,7 +318,7 @@
       "authority": 3,
       "source_type": "watchlist",
       "requires_official_confirmation": true,
-      "checked_at": "2026-12-01T03:51:23Z",
+      "checked_at": "2026-12-02T04:28:52Z",
       "ok": true,
       "http_status": 200,
       "classification": "possible",
