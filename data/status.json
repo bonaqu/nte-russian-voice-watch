@@ -15,7 +15,7 @@
   "state": "NO_RUSSIAN_VOICE",
   "state_label_ru": "Русской озвучки нет",
   "confidence": "high",
-  "last_checked_at": "2026-12-18T22:48:32Z",
+  "last_checked_at": "2026-12-19T06:13:25Z",
   "last_change_at": "2026-09-16T06:02:51Z",
   "check_interval_hours": 6,
   "source_health": {
@@ -45,5 +45,5 @@
   "confirmed_event": null,
   "state_changed": false,
   "methodology_version": "1.1.0",
-  "evidence_signature": "723226f310372f82d6a7c54526f41dd1aae568f22d84d9e9d8eb3f7ea1475020"
+  "evidence_signature": "3da5ecfffccec043612da3e73c8814c704392e1828eee724f3ff47f705c4631f"
 }
