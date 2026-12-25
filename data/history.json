@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T19:31:08Z",
+  "generated_at": "2026-12-25T07:40:19Z",
   "entries": [
     {
       "checked_at": "2026-06-21T18:06:40Z",
@@ -6524,6 +6524,17 @@
       "changed": true,
       "elapsed_seconds": 20709068,
       "evidence_signature": "a7639b538f615f91"
+    },
+    {
+      "checked_at": "2026-12-25T07:40:19Z",
+      "state": "NO_RUSSIAN_VOICE",
+      "state_label_ru": "Русской озвучки нет",
+      "confidence": "high",
+      "successful": 13,
+      "failed": 0,
+      "changed": true,
+      "elapsed_seconds": 20752819,
+      "evidence_signature": "9126de693b1a54b9"
     }
   ]
 }
